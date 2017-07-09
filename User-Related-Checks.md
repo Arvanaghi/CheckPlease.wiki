@@ -1,6 +1,6 @@
 ### Cursor position
 
-A sandbox or idle user may have its cursor in the same position on the screen after several seconds, minutes, or hours of system uptime. Get the cursor coordinates, wait a specified number of seconds, and then check the coordinates again. If the coordinates are the same, the payload will not execute.
+A sandbox or idle user may have a cursor in the same position on the screen after several seconds, minutes, or hours. Get the cursor coordinates, wait a specified number of seconds, and then check the coordinates again. If the coordinates are the same, the payload will not execute.
 
 **Example:** Check for a new cursor position after 300 seconds (5 minutes)
 ```
