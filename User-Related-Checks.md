@@ -38,6 +38,7 @@ Ensure the username running your payload is the one you expect.
 ```
 .\username.ps1 "Chris Truncer"
 ```
+<img src="https://arvanaghi.com/hostedimages/usernamerb.png" width="450">
 
 ### Microsoft Word Custom Dictionary Entries
 
