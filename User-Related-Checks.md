@@ -1,6 +1,6 @@
 ### User prompt
 
-Prompting a user to click "OK" on a pop-up dialog box can be a good way to ensure a user both exists and is active on the target system. This check uses `user32.dll`'s `MessageBoxW` function, which allows you to customize the content of the pop-up box, the number of options (e.g. Yes, No, Cancel), and if an icon should appear. 
+Prompting a user to click on a pop-up dialog box can be a good way to ensure a user both exists and is active on the target system. This check uses `user32.dll`'s `MessageBoxW` function, which allows you to customize the content of the pop-up box, the number of options (e.g. Yes, No, Cancel), and if an icon should appear. 
 
 Customize the title and the message of the dialog box to present by passing the title first and the message second.
 
