@@ -36,7 +36,7 @@ Ensure the username running your payload is the one you expect.
 
 **Example**: Only execute if user is "Chris Truncer"
 ```
-.\username.ps1 "Chris Truncer"
+ruby username.rb "Chris Truncer"
 ```
 <img src="https://arvanaghi.com/hostedimages/usernamerb.png" width="450">
 
