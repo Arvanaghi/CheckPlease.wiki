@@ -1,3 +1,16 @@
+### User prompt
+
+Prompting a user to click "OK" on a pop-up dialog box can be a good way to ensure a user both exists and is active on the target system. This check uses `user32.dll`'s `MessageBoxW` function, which allows you to customize the content of the pop-up box, the number of options (e.g. Yes, No, Cancel), and if an icon should appear. 
+
+Customize the title and the message of the dialog box to present by passing the title first and the message second.
+
+**Example:** Present a dialog box with title "CheckPlease" and message "By @Arvanaghi and @ChrisTruncer"
+
+```
+.\user_prompt.ps1 "CheckPlease" "By @Arvanaghi and @ChrisTruncer"
+```
+<img src="https://arvanaghi.com/hostedimages/userpromptgo.gif" width="450">
+
 ### Cursor position
 
 A sandbox or idle user may have a cursor in the same position on the screen after several seconds, minutes, or hours. Get the cursor coordinates, wait a specified number of seconds, and then check the coordinates again. If the coordinates are the same, the payload will not execute.
