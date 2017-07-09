@@ -15,10 +15,11 @@ Customize the title and the message of the dialog box to present by passing the 
 
 A sandbox or idle user may have a cursor in the same position on the screen after several seconds, minutes, or hours. Get the cursor coordinates, wait a specified number of seconds, and then check the coordinates again. If the coordinates are the same, the payload will not execute.
 
-**Example:** Check for a new cursor position after 300 seconds (5 minutes)
+**Example:** Check for a new cursor position after 3 seconds (impractically low number of seconds for purposes of the .gif)
 ```
-.\cursor_position.ps1 300
+.\cursor_position.ps1 3
 ```
+<img src="https://arvanaghi.com/hostedimages/cursorpos.gif" width="450">
 
 ### Mouse clicks
 
