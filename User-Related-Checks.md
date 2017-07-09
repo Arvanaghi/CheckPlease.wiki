@@ -4,12 +4,12 @@ Prompting a user to click "OK" on a pop-up dialog box can be a good way to ensur
 
 Customize the title and the message of the dialog box to present by passing the title first and the message second.
 
-**Example:** Present a dialog box with title "CheckPlease" and message "By @Arvanaghi and @ChrisTruncer"
+**Example:** Present a dialog box with title "System Update" and message "Your system has updated successfully."
 
 ```
-.\user_prompt.ps1 "CheckPlease" "By @Arvanaghi and @ChrisTruncer"
+.\user_prompt.ps1 "System Update" "Your system has updated successfully."
 ```
-<img src="https://arvanaghi.com/hostedimages/userpromptgo.gif" width="450">
+<img src="https://arvanaghi.com/hostedimages/userprompt.gif" width="450">
 
 ### Cursor position
 
