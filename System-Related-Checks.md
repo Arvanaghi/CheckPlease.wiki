@@ -98,3 +98,13 @@ This check makes sure at least two web browsers have been downloaded on the syst
 ```
 .\minimum_num_browsers.ps1
 ```
+
+### Microsoft Word Custom Dictionary Entries
+
+A seldom used system or sandbox may not have added any custom entires to the default Microsoft Word dictionary (e.g. right clicking on an underlined word and clicking "Add to Dictionary"). This check requires a minimum number of words to have been added to the custom dictionary. The default value is 1.
+
+**Example:** Make sure more than 2 words have been added to the Microsoft Word custom dictionary
+
+```
+.\msword_custom_dict_size.ps1 2
+```
