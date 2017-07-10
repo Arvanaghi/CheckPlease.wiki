@@ -88,3 +88,13 @@ By counting the number of subkeys under `USBSTOR`, we can see how many USB devic
 ```
 .\usb.ps1 4
 ```
+
+### Minimum Number of Browsers
+
+This check makes sure at least two web browsers have been downloaded on the system. It currently checks for Chrome, Internet Explorer, and Firefox at their respective `HKEY_LOCAL_MACHINE` Registry paths. A less-commonly used system or sandbox environment may only have Internet Explorer. This check accepts no arguments.
+
+**Example:**
+
+```
+.\minimum_num_browsers.ps1
+```
