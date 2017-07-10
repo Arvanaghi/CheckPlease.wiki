@@ -31,7 +31,7 @@ Checks all loaded DLLs in every accessible running process on the system against
 
 Ensures that the domain name of the system matches a user-specified string. 
 
-**Example:** Check that the current domain is corp.mycompany.com
+**Example:** Check that the computer belongs to the corp.mycompany.com domain.
 
 ```
 .\domain.ps1 corp.mycompany.com
@@ -41,8 +41,18 @@ Ensures that the domain name of the system matches a user-specified string.
 
 Checks certain filepaths for known files associated with sandboxes. If any of these files are found on the system, the payload will not execute. This check accepts no arguments.
 
-**Example:** Make sure no known sandbox-related files exist on disk. 
+**Example:** Ensure no known sandbox-related files exist on disk. 
 
 ```
 .\filepath_existence.ps1
+```
+
+### Hostname
+
+Ensures the hostname of the system matches a user-specified string.
+
+**Example:** Check that the hostname of the system is Chris-PC070239
+
+```
+.\hostname.ps1 Chris-PC070239
 ```
