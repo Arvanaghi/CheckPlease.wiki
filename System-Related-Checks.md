@@ -108,3 +108,33 @@ A seldom used system or sandbox may not have added any custom entires to the def
 ```
 .\msword_custom_dict_size.ps1 2
 ```
+
+### Process Names
+
+Checks all running processes on the system against a set of known sandbox, malware-analysis, and debugging-related process names. If any of the running processes match one of these known processes, the payload will not execute. This check accepts no arguments.
+
+**Example:**
+
+```
+.\check_all_process_names.ps1
+```
+
+### Processors
+
+Requires a minimum number of processors to exist on the system. 
+
+**Example:** Require at least 3 processors to exist on the system.
+
+```
+.\processors.ps1 3
+```
+
+### RAM Size
+
+Requires the total amount of physical memory (RAM) on the system to exceed one gibibyte. This check accepts no arguments.
+
+**Example:**
+
+```
+.\ram.ps1
+```
