@@ -71,8 +71,20 @@ Certain MAC addresses are indicative of a sandbox or virtual-machine environment
 
 Virtual machines, sandboxes, and seldom-used systems often have fewer running processes than active hosts. This check ensures that at least a user-specified number of processes are running on the system. The default value is 50 processes.
 
-**Example:** Ensure more than 65 processes are running on the target system.
+**Example:** Checks that more than 65 processes are running on the target system.
 
 ```
 .\minimum_num_running_processes.ps1 65
+```
+
+### Minimum USB Devices Ever Mounted
+
+Legitimate systems will likely have mounted several USB devices over their history. Windows 7 maintains a log of all USB devices ever mounted on the system in the `HKEY_LOCAL_MACHINE` hive, at `HKEY_LOCAL_MACHINE\\SYSTEM\ControlSet001\Enum\USBSTOR. Each USB device ever mounted becomes its own subkey under `USBSTOR`.
+
+By counting the number of subkeys under `USBSTOR`, we can see how many USB devices have ever been mounted on the system. Note that this check does not work on Windows 10. The default value is 2.
+
+**Example:** Check that at least 4 USB devices have ever been mounted on the system.
+
+```
+.\usb.ps1 4
 ```
