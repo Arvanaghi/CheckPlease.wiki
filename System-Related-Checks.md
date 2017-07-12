@@ -158,3 +158,16 @@ As a system's usage grows over time, the size of its Registry tends to increase 
 ```
 .\registry_size.ps1 100
 ```
+
+### Sleep Acceleration
+
+In malware sandboxes, calls to `sleep` are hooked and accelerated so that the sandbox can perform dynamic analysis on the malware without having to wait for long periods of time. This module queries `pool.ntp.org`, a cluster of NTP servers, which serve as an external source of the current time. 
+
+This module queries the NTP cluster for the current time, then sleeps for a user-specified number of seconds. After sleeping, the module queries the NTP cluster again for the current time. If no sleep acceleration exists on the system, then the difference in elapsed times between the two queries will be at least as long as the sleep duration. Otherwise, sleep acceleration exists, in which the malware is almost certainly running in a sandbox. 
+
+**Example:** Check if a sleep call for 30 seconds is accelerated.
+
+```
+.\sleep_acceleration.ps1 30
+```
+
