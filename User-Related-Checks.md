@@ -23,18 +23,18 @@ A sandbox or idle user may have a cursor in the same position on the screen afte
 
 ### Mouse clicks
 
-Mouse clicks can be a good indicator of user activity on a system. Specify a number of mouse clicks required by the user before executing the payload.
+An active user will be clicking his or her mouse often. Waiting for a minimum number of mouse clicks to occur can serve as an indicator that a user is present on the system. Note that many sandboxes now simulate mouse clicks. 
 
-**Example:** Execute after 8 clicks. 
+**Example:** Execute the payload after 8 mouse clicks. 
 ```
 .\mouse_clicks.ps1 8
 ```
 
 ### Username
 
-Ensure the username running your payload is the one you expect.
+Ensure the user running your payload is the one you expect.
 
-**Example**: Only execute if user is "Chris Truncer"
+**Example**: Only execute if the user is "Chris Truncer"
 ```
 ruby username.rb "Chris Truncer"
 ```
