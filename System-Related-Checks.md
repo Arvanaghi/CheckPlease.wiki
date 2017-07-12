@@ -138,3 +138,23 @@ Requires the total amount of physical memory (RAM) on the system to exceed one g
 ```
 .\ram.ps1
 ```
+
+### Registry
+
+Certain keys in the Registry only exist in virtual machines, and certain values in the Registry will have sandbox-indicative strings within them when in a virtual machine. This module enumerates those keys and values and searches for any indication of running in a virtual environment. This check accepts no arguments.
+
+**Example:**
+
+```
+.\registry.ps1
+```
+
+### Registry Size
+
+As a system's usage grows over time, the size of its Registry tends to increase due to factors like downloading new software and creating new preferences. A small Registry may suggest the system is not often in use or only exists in a virtual environment dedicated to running malware. The default value is 55 MB.
+
+**Example:** Ensure the Registry is at least 100 MB in size.
+
+```
+.\registry_size.ps1 100
+```
