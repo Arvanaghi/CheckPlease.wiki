@@ -171,3 +171,22 @@ This module queries the NTP cluster for the current time, then sleeps for a user
 .\sleep_acceleration.ps1 30
 ```
 
+### UTC Timezone
+
+Some sandboxes run in UTC timezones by default. This module checks to make sure the target environment does not. This check accepts no arguments.
+
+**Example:**
+
+```
+.\utc.ps1
+```
+
+### Windows Updates
+
+Seldom used systems likely will not have as many Windows updates installed as systems with greater usage. The default number of updates to check for is 50.
+
+**Example:** Check that at least 120 Windows updates have been installed.
+
+```
+.\windows_updates.ps1
+```
